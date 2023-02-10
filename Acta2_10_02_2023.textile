@@ -8,5 +8,6 @@ Organización de tareas:
 - Documentación(Todo el grupo).
 - Hacer pull request con una rama develop y una rama para cada persona del grupo(Todo el grupo).
 - Decisión del IDE y del entorno de trabajo común a todo el equipo(Visual Code).
+- Mirar extensiones para git (VisualCode)
 
 
