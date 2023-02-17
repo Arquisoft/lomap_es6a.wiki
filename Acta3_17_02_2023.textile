@@ -1,0 +1,12 @@
+Participantes:
+Javier Novella Tomás
+Pablo Fernández Díaz
+Alonso Antuña Gómez
+Rubén Díaz Zapico
+Sergio Moro Muñiz
+Organización de tareas:
+- Continuar documentación(Todo el grupo).
+- Reunión para la creación de la base de datos (Todo el grupo).
+  -Diseño de la base de datos
+  -Creación y adición al proyecto
+-Reunión división trabajo back-end y front-end
