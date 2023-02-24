@@ -1,0 +1,10 @@
+Participantes:
+Javier Novella Tomás
+Pablo Fernández Díaz
+Alonso Antuña Gómez
+Rubén Díaz Zapico
+Sergio Moro Muñiz
+Organización de tareas:
+-Arreglo de la documentación (Todo el grupo)
+-División en front y back
+-Inserción inicial de api de mapas
