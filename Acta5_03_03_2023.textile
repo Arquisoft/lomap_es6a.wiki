@@ -7,7 +7,6 @@ Sergio Moro Muñiz
 Organización de tareas:
 -Arreglo de la documentación (Todo el grupo)
 -Prototipos de pantalla
--Login
--Front-end: Alonso y Javi
--Back-end: Rubén, Sergio y Pablo 
+-Login y register: Rubén, Sergio y Pablo (Front-end y Back-end)
+-Fragmentos(nav y footer), pantalla del mapa y añadir marcadores: Alonso y Javi
 -Modificación del primer prototipo del mapa(ya hecho)
