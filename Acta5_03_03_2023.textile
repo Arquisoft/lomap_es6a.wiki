@@ -1,0 +1,13 @@
+Participantes:
+Javier Novella Tomás
+Pablo Fernández Díaz
+Alonso Antuña Gómez
+Rubén Díaz Zapico
+Sergio Moro Muñiz
+Organización de tareas:
+-Arreglo de la documentación (Todo el grupo)
+-Prototipos de pantalla
+-Login
+-Front-end: Alonso y Javi
+-Back-end: Rubén, Sergio y Pablo 
+-Modificación del primer prototipo del mapa(ya hecho)
