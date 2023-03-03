@@ -8,5 +8,5 @@ Organización de tareas:
 -Arreglo de la documentación (Todo el grupo)
 -Prototipos de pantalla
 -Login y register: Rubén, Sergio y Pablo (Front-end y Back-end)
--Fragmentos(nav y footer), pantalla del mapa y añadir marcadores: Alonso y Javi
+-Fragmentos(nav y footer), pantalla del mapa y añadir marcadores: Alonso y Javi (Front-end y Back-end)
 -Modificación del primer prototipo del mapa(ya hecho)
