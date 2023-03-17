@@ -7,4 +7,5 @@ Sergio Moro Muñiz
 Organización de tareas:
 -Modificación de la documentación (Todo el grupo)
 -Creación de formulario para añadir marcadores con mas información(categoria, color): Alonso y Javi (front-end y back-end)
+-Eliminar marcadores: Alonso y Javi (front-end y back-end)
 -Creación de "amigos" en la aplicación : Rubén, Sergio y Pablo (front-end y back-end)
