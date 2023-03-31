@@ -1,0 +1,11 @@
+Participantes:
+Javier Novella Tomás
+Pablo Fernández Díaz
+Alonso Antuña Gómez
+Rubén Díaz Zapico
+Sergio Moro Muñiz
+Organización de tareas:
+-Creación de vista para visualizar comentarios de cada pod (Javier y Alonso)
+-Creación de “amigos” en la aplicación, investigar como gestionarlo desde inrupt: Rubén, Sergio y Pablo (front-end)
+-Creación de pruebas para cada componente del proyecto
+-Actualización de la documentación(todos)
