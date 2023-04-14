@@ -1,0 +1,11 @@
+Participantes:
+Javier Novella Tomás
+Pablo Fernández Díaz
+Alonso Antuña Gómez
+Rubén Díaz Zapico
+Sergio Moro Muñiz
+Organización de tareas:
+-Modificar la ventana de mapa para que se pueda compartir una chincheta con alguno de tus amigos o con todos (Sergio)
+-Modificar donde se guarda todo en los pods poniendolo en private y dando permisos a tus amigos (Javier)
+-Integración continua (Alonso)
+-Test unitarios (Ruben, Sergio y Pablo)
