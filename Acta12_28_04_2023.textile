@@ -5,6 +5,6 @@ Alonso Antuña Gómez
 Rubén Díaz Zapico
 Sergio Moro Muñiz
 Organización de tareas:
-- Test de carga (Javier)
+-Test de carga (Javier)
 -Refactorizar el codigo, mvc (Alonso y Sergio)
 -Test y arreglar lo de la sesion para los test (Pablo y Ruben)
